@@ -640,8 +640,10 @@
       },
       "tags": {
         "amenity": "recycling",
-        "operator": "ASIA"
+        "operator": "Azienda Servizi Integrati Ambientali Trentino",
+        "operator:wikidata": "Q140402347"
       }
+      "matchNames": ["asia"],
     },
     {
       "displayName": "association Jardin de Traverse",
